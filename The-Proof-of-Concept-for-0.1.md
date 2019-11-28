@@ -1,7 +1,8 @@
 Because Arduino or other embedded hardware does not have enough memory, it would be best to avoid any overhead in the data structure. Using bitmask operators or enumerations could provide a good solution for reducing data transfer amount.
 
-= Commands =
-== Commands towards the Radionics Device ==
+# Commands
+
+## Commands towards the Radionics Device
 
 | Command  | Int Value |
 |--------- |-----------|
@@ -12,5 +13,6 @@ Because Arduino or other embedded hardware does not have enough memory, it would
 | reset    | 4         |
 | grounding| 5         |
 
-=== commands ===
+### commands
+
 "commands" list all available commands, plus all extra commands which are not part of the default list. The list provides the name and the integer value.

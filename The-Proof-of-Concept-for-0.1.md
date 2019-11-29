@@ -13,6 +13,7 @@ Because Arduino or other embedded hardware does not have enough memory, it would
 | reset    | 4         |
 | grounding| 5         |
 | trng     | 6         |
+| clear    | 7         |
 
 ### commands
 
@@ -36,6 +37,12 @@ Most embedded devices have a reset switch, which could be triggered remotely by 
 
 ### grounding
 
+Dedicated grounding function. Could be replaced with broadcasting a special rate(s).
+
 ### trng
 
 Sends back TRNG data to the PC.
+
+### clear
+
+UV light is used in the older versions of the AetherOne with Arduino. This dedicated function signals the clearing process.

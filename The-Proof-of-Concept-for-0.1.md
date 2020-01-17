@@ -1,5 +1,18 @@
 Because Arduino or other embedded hardware does not have enough memory, it would be best to avoid any overhead in the data structure. Using bitmask operators or enumerations could provide a good solution for reducing data transfer amount.
 
+# Radionics Workflow
+
+The RadionicsProtocol should help a new developer to implement functionality for radionics workflows.
+
+A typical workflow looks like this:
+
+1. Anamnesis (similar as in homeopathy)
+2. Grounding (if necessary)
+3. Analysis (including GV checks)
+4. Broadcast (one or more rates, scheduling)
+5. Countercheck Analysis (mostly a GV check)
+6. Grounding
+
 # Abstraction and Modularization
 
 The protocol helps to program abstractions for APIs and libraries, which can be embedded in diverse applications.

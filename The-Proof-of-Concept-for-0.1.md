@@ -12,6 +12,7 @@ A typical workflow looks like this:
 4. Broadcast (one or more rates, scheduling)
 5. Countercheck Analysis (mostly a GV check)
 6. Grounding
+7. Clear the device and surrounding (UV light or specialized rates)
 
 # Abstraction and Modularization
 
